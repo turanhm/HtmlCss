@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Time Table</title>
+<style>
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 6px 10px;
+    text-align: center;
+    font-size: 14px;
+  }
+  th {
+    font-weight: bold;
+  }
+  /* Lunch cell centered in the middle */
+  .lunch-cell {
+    font-weight: bold;
+    font-size: 16px;
+    vertical-align: middle;
+  }
+  caption {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .day-period {
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+<table>
+  <caption>TIME TABLE</caption>
+  <thead>
+    <tr>
+      <th class="day-period" rowspan="2">Day/Period</th>
+      <th>I<br>9:30-10:20</th>
+      <th>II<br>10:20-11:10</th>
+      <th>III<br>11:10-12:00</th>
+      <th>12:00-12:40</th>
+      <th>IV<br>12:40-1:30</th>
+      <th>V<br>1:30-2:20</th>
+      <th>VI<br>2:20-3:10</th>
+      <th>VII<br>3:10-4:00</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="day-period">Monday</td>
+      <td>Eng</td>
+      <td>Mat</td>
+      <td>Che</td>
+      <td class="lunch-cell" rowspan="6" style="vertical-align: middle;">LUNCH</td>
+      <td></td>
+      <td>LAB</td>
+      <td></td>
+      <td>Phy</td>
+    </tr>
+    <tr>
+      <td class="day-period">Tuesday</td>
+      <td></td>
+      <td>LAB</td>
+      <td></td>
+      <td>Eng</td>
+      <td>Che</td>
+      <td>Mat</td>
+      <td>SPORTS</td>
+    </tr>
+    <tr>
+      <td class="day-period">Wednesday</td>
+      <td>Mat</td>
+      <td>phy</td>
+      <td>Eng</td>
+      <td>Che</td>
+      <td></td>
+      <td>LIBRARY</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="day-period">Thursday</td>
+      <td>Phy</td>
+      <td>Eng</td>
+      <td>Che</td>
+      <td>LAB</td>
+      <td></td>
+      <td>Mat</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td class="day-period">Friday</td>
+      <td></td>
+      <td>LAB</td>
+      <td></td>
+      <td>Mat</td>
+      <td>Che</td>
+      <td>Eng</td>
+      <td>Phy</td>
+    </tr>
+    <tr>
+      <td class="day-period">Saturday</td>
+      <td>Eng</td>
+      <td>Che</td>
+      <td>Mat</td>
+      <td></td>
+      <td>SEMINAR</td>
+      <td></td>
+      <td>SPORTS</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
